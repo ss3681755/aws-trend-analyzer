@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated reports
+*.xlsx
+
+# Virtual environment
+venv/
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
